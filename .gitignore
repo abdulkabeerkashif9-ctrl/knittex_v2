@@ -3,5 +3,5 @@
 *.egg-info
 *.swp
 tags
-knittex/docs/current
+knittex_v2/docs/current
 node_modules/

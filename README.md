@@ -1,7 +1,7 @@
 ## Knittex
 
-for knittex
+for knittex_v2
 
 #### License
 
-mit# knittex
+mit# knittex_v2

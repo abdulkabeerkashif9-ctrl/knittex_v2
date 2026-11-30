@@ -1,7 +1,7 @@
-app_name = "knittex"
-app_title = "Knittex"
+app_name = "knittex_v2"
+app_title = "Knittex V2"
 app_publisher = "Safdar Ali"
-app_description = "for knittex"
+app_description = "for knittex_v2"
 app_email = "safdar211@gmail.com"
 app_license = "mit"
 
@@ -9,15 +9,15 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/knittex/css/knittex.css"
-# app_include_js = "/assets/knittex/js/knittex.js"
+# app_include_css = "/assets/knittex_v2/css/knittex.css"
+# app_include_js = "/assets/knittex_v2/js/knittex.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/knittex/css/knittex.css"
-# web_include_js = "/assets/knittex/js/knittex.js"
+# web_include_css = "/assets/knittex_v2/css/knittex.css"
+# web_include_js = "/assets/knittex_v2/js/knittex.js"
 
 # include custom scss in every website theme (without file extension ".scss")
-# website_theme_scss = "knittex/public/scss/website"
+# website_theme_scss = "knittex_v2/public/scss/website"
 
 # include js, css files in header of web form
 # webform_include_js = {"doctype": "public/js/doctype.js"}
@@ -54,43 +54,43 @@ app_license = "mit"
 
 # add methods and filters to jinja environment
 # jinja = {
-# 	"methods": "knittex.utils.jinja_methods",
-# 	"filters": "knittex.utils.jinja_filters"
+# 	"methods": "knittex_v2.utils.jinja_methods",
+# 	"filters": "knittex_v2.utils.jinja_filters"
 # }
 
 # Installation
 # ------------
 
-# before_install = "knittex.install.before_install"
-# after_install = "knittex.install.after_install"
+# before_install = "knittex_v2.install.before_install"
+# after_install = "knittex_v2.install.after_install"
 
 # Uninstallation
 # ------------
 
-# before_uninstall = "knittex.uninstall.before_uninstall"
-# after_uninstall = "knittex.uninstall.after_uninstall"
+# before_uninstall = "knittex_v2.uninstall.before_uninstall"
+# after_uninstall = "knittex_v2.uninstall.after_uninstall"
 
 # Integration Setup
 # ------------------
 # To set up dependencies/integrations with other apps
 # Name of the app being installed is passed as an argument
 
-# before_app_install = "knittex.utils.before_app_install"
-# after_app_install = "knittex.utils.after_app_install"
+# before_app_install = "knittex_v2.utils.before_app_install"
+# after_app_install = "knittex_v2.utils.after_app_install"
 
 # Integration Cleanup
 # -------------------
 # To clean up dependencies/integrations with other apps
 # Name of the app being uninstalled is passed as an argument
 
-# before_app_uninstall = "knittex.utils.before_app_uninstall"
-# after_app_uninstall = "knittex.utils.after_app_uninstall"
+# before_app_uninstall = "knittex_v2.utils.before_app_uninstall"
+# after_app_uninstall = "knittex_v2.utils.after_app_uninstall"
 
 # Desk Notifications
 # ------------------
 # See frappe.core.notifications.get_notification_config
 
-# notification_config = "knittex.notifications.get_notification_config"
+# notification_config = "knittex_v2.notifications.get_notification_config"
 
 # Permissions
 # -----------
@@ -129,39 +129,39 @@ app_license = "mit"
 
 # scheduler_events = {
 # 	"all": [
-# 		"knittex.tasks.all"
+# 		"knittex_v2.tasks.all"
 # 	],
 # 	"daily": [
-# 		"knittex.tasks.daily"
+# 		"knittex_v2.tasks.daily"
 # 	],
 # 	"hourly": [
-# 		"knittex.tasks.hourly"
+# 		"knittex_v2.tasks.hourly"
 # 	],
 # 	"weekly": [
-# 		"knittex.tasks.weekly"
+# 		"knittex_v2.tasks.weekly"
 # 	],
 # 	"monthly": [
-# 		"knittex.tasks.monthly"
+# 		"knittex_v2.tasks.monthly"
 # 	],
 # }
 
 # Testing
 # -------
 
-# before_tests = "knittex.install.before_tests"
+# before_tests = "knittex_v2.install.before_tests"
 
 # Overriding Methods
 # ------------------------------
 #
 # override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "knittex.event.get_events"
+# 	"frappe.desk.doctype.event.event.get_events": "knittex_v2.event.get_events"
 # }
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
 # override_doctype_dashboards = {
-# 	"Task": "knittex.task.get_dashboard_data"
+# 	"Task": "knittex_v2.task.get_dashboard_data"
 # }
 
 # exempt linked doctypes from being automatically cancelled
@@ -175,13 +175,13 @@ app_license = "mit"
 
 # Request Events
 # ----------------
-# before_request = ["knittex.utils.before_request"]
-# after_request = ["knittex.utils.after_request"]
+# before_request = ["knittex_v2.utils.before_request"]
+# after_request = ["knittex_v2.utils.after_request"]
 
 # Job Events
 # ----------
-# before_job = ["knittex.utils.before_job"]
-# after_job = ["knittex.utils.after_job"]
+# before_job = ["knittex_v2.utils.before_job"]
+# after_job = ["knittex_v2.utils.after_job"]
 
 # User Data Protection
 # --------------------
@@ -211,5 +211,5 @@ app_license = "mit"
 # --------------------------------
 
 # auth_hooks = [
-# 	"knittex.auth.validate"
+# 	"knittex_v2.auth.validate"
 # ]

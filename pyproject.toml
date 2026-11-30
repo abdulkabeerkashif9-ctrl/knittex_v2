@@ -1,9 +1,9 @@
 [project]
-name = "knittex"
+name = "knittex_v2"
 authors = [
     { name = "Safdar Ali", email = "safdar211@gmail.com"}
 ]
-description = "for knittex"
+description = "for knittex_v2"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

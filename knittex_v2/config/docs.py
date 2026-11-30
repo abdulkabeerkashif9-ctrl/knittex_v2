@@ -2,7 +2,7 @@
 Configuration for docs
 """
 
-# source_link = "https://github.com/[org_name]/knittex"
+# source_link = "https://github.com/[org_name]/knittex_v2"
 # headline = "App that does everything"
 # sub_heading = "Yes, you got that right the first time, everything"
 
